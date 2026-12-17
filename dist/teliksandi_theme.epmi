@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<epm id='http://bazaar.eprints.org/id/epm/teliksandi_theme' xmlns='http://eprints.org/ep2/data/2.0'>
+  <epmid>teliksandi_theme</epmid>
+  <uri>http://bazaar.eprints.org/id/epm/teliksandi_theme</uri>
+  <documents>
+    <document id='http://bazaar.eprints.org/id/document/1'>
+      <docid>1</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://bazaar.eprints.org/id/file/1'>
+          <fileid>1</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_theme/cfg/cfg.d/z_teliksandi_theme.pl</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>d6e79b123365e855e07200db37d3a695</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>5159</filesize>
+          <mtime>2026-12-17 10:48:05</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/2'>
+          <fileid>2</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_theme/cfg/static/javascript/auto/97_teliksandi_theme.js</filename>
+          <mime_type>application/javascript</mime_type>
+          <hash>61626944d964e23d77ec7bc88817f5f1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3508</filesize>
+          <mtime>2026-12-17 10:48:05</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/3'>
+          <fileid>3</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_theme/cfg/static/javascript/teliksandi_theme_app.js</filename>
+          <mime_type>application/javascript</mime_type>
+          <hash>f48130cedaa87a6cfbd487e7c1f3d36b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>47757</filesize>
+          <mtime>2026-12-17 10:49:09</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/4'>
+          <fileid>4</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_theme/cfg/static/style/auto/zzz_teliksandi_theme.css</filename>
+          <mime_type>text/css</mime_type>
+          <hash>911c4f551a85ca8c98a531184e910754</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1663</filesize>
+          <mtime>2026-12-17 10:48:05</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/5'>
+          <fileid>5</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_theme/cfg/static/style/fonts/plus-jakarta-sans-latin.woff2</filename>
+          <mime_type>font/woff2</mime_type>
+          <hash>7660bd9909fb097989b19471a75f1b7a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>27348</filesize>
+          <mtime>2026-12-17 10:42:31</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/6'>
+          <fileid>6</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_theme/cfg/static/style/teliksandi_theme.css</filename>
+          <mime_type>text/css</mime_type>
+          <hash>f0e07fe3f1e2a42fb4bb95a6fb09e8d9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>24277</filesize>
+          <mtime>2026-12-17 10:49:09</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/7'>
+          <fileid>7</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>lang/en/phrases/teliksandi_theme.xml</filename>
+          <mime_type>application/xml</mime_type>
+          <hash>57796f8987eaea3a146ef64031726cae</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>613</filesize>
+          <mtime>2026-12-17 10:16:56</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/8'>
+          <fileid>8</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Screen/EPMC/TeliksandiTheme.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>80087a6f1d147a59376b425726f37584</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1098</filesize>
+          <mtime>2026-12-17 10:16:56</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/9'>
+          <fileid>9</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>static/images/epm/teliksandi_theme.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>3cb6367943f44875dfe69a18862870a1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1253</filesize>
+          <mtime>2026-12-17 10:49:18</mtime>
+        </file>
+      </files>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <content>install</content>
+    </document>
+    <document id='http://bazaar.eprints.org/id/document/2'>
+      <docid>2</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://bazaar.eprints.org/id/file/10'>
+          <fileid>10</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2</objectid>
+          <filename>static/images/epm/teliksandi_theme.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>3cb6367943f44875dfe69a18862870a1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1253</filesize>
+          <mtime>2026-12-17 10:49:18</mtime>
+        </file>
+      </files>
+      <mime_type>image/png</mime_type>
+      <format>image</format>
+      <language>en</language>
+      <security>public</security>
+      <main>static/images/epm/teliksandi_theme.png</main>
+      <content>coverimage</content>
+    </document>
+  </documents>
+  <version>2.0.1</version>
+  <controller>EPMC::TeliksandiTheme</controller>
+  <creators>
+    <item>
+      <name>
+        <family>Kurniawan</family>
+        <given>Aris</given>
+      </name>
+      <id>repository@unsoed.ac.id</id>
+    </item>
+  </creators>
+  <datestamp>2026-12-17 10:49:18</datestamp>
+  <title>Teliksandi Theme</title>
+  <description>Dual-surface theme for EPrints 3.3.x: preserves UNSOED Deep Navy + Gold frontend with bundled self-hosted Plus Jakarta Sans WOFF2 font (zero external requests), and transforms the backend (/cgi/users/*) into a modern Hybrid App-Shell Dashboard featuring a collapsible Deep Navy sidebar, Admin Tools card grid, semantic status pills, and bundled inline vector SVG icons replacing legacy 2005 EPrints icons. 100% reversible.</description>
+  <home_page>https://github.com/ariskurniawan-bit/teliksandi-theme</home_page>
+  <icon>images/epm/teliksandi_theme.png</icon>
+</epm>

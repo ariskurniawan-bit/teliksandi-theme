@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Teliksandi Theme Bootstrap Variables v2.0.1 (Self-Hosted Plus Jakarta Sans)
+   + Immediate Header Suppression on Workspace Pages (Zero Flicker)
+   ========================================================================== */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("./fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+}
+
+:root,
+html.ts-theme-active {
+  --ts-primary: #071e3d;
+  --ts-primary-mid: #0b2e59;
+  --ts-primary-hover: #13447e;
+  --ts-primary-soft: #eef4fb;
+  --ts-accent: #f5b800;
+  --ts-accent-hover: #dfa600;
+  --ts-accent-soft: #fef9e7;
+  --ts-bg: #f4f7fa;
+  --ts-surface: #ffffff;
+  --ts-surface-muted: #f8fafc;
+  --ts-ink: #1e293b;
+  --ts-muted: #64748b;
+  --ts-border: #e2e8f0;
+  --ts-border-strong: #cbd5e1;
+  --ts-font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html.ts-theme-active,
+html.ts-theme-active body {
+  font-family: var(--ts-font-sans) !important;
+  background-color: var(--ts-bg) !important;
+  color: var(--ts-ink) !important;
+}
+
+html.ts-theme-active.ts-mode-workspace:not(.ts-no-shell) .repo-topbar,
+html.ts-theme-active.ts-mode-workspace:not(.ts-no-shell) .repo-navbar,
+html.ts-theme-active.ts-mode-workspace:not(.ts-no-shell) .repo-subhero,
+html.ts-theme-active.ts-mode-workspace:not(.ts-no-shell) .repo-footer,
+html.ts-theme-active.ts-mode-workspace:not(.ts-no-shell) .ep_tm_header,
+html.ts-theme-active.ts-mode-workspace:not(.ts-no-shell) .ep_tm_footer {
+  display: none !important;
+}
