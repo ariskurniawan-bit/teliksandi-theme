@@ -44,7 +44,8 @@
     shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
     checkCircle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>',
     alertTriangle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
-    xCircle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>'
+    xCircle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>',
+    close: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
   };
 
   function iconSvg(name, cls) {
@@ -729,8 +730,20 @@
       } catch (e) {}
     });
 
+    var closeDrawerBtn = document.createElement("button");
+    closeDrawerBtn.type = "button";
+    closeDrawerBtn.className = "ts-sb-close-btn";
+    closeDrawerBtn.setAttribute("title", "Tutup Menu");
+    closeDrawerBtn.setAttribute("aria-label", "Tutup Menu");
+    closeDrawerBtn.appendChild(iconSvg("close", "ts-sb-close-ico"));
+    closeDrawerBtn.addEventListener("click", function () {
+      document.documentElement.classList.remove("ts-sidebar-open");
+      if (mobileBtn) mobileBtn.setAttribute("aria-expanded", "false");
+    });
+
     sbHead.appendChild(sbBrand);
     sbHead.appendChild(collapseBtn);
+    sbHead.appendChild(closeDrawerBtn);
     sidebar.appendChild(sbHead);
 
     var sbSearchForm = document.createElement("form");
@@ -877,10 +890,27 @@
     var mobileBtn = document.createElement("button");
     mobileBtn.type = "button";
     mobileBtn.className = "ts-mobile-menu-btn";
-    mobileBtn.setAttribute("aria-label", "Open sidebar");
+    mobileBtn.setAttribute("aria-label", "Buka Menu Workspace");
+    mobileBtn.setAttribute("aria-expanded", "false");
     mobileBtn.appendChild(iconSvg("menu"));
+    var mobileLbl = document.createElement("span");
+    mobileLbl.className = "ts-mobile-menu-label";
+    mobileLbl.textContent = "Menu";
+    mobileBtn.appendChild(mobileLbl);
     mobileBtn.addEventListener("click", function () {
-      document.documentElement.classList.toggle("ts-sidebar-open");
+      var isOpen = document.documentElement.classList.toggle("ts-sidebar-open");
+      mobileBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+
+    backdrop.addEventListener("click", function () {
+      mobileBtn.setAttribute("aria-expanded", "false");
+    });
+
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && document.documentElement.classList.contains("ts-sidebar-open")) {
+        document.documentElement.classList.remove("ts-sidebar-open");
+        mobileBtn.setAttribute("aria-expanded", "false");
+      }
     });
 
     var crumb = document.createElement("nav");

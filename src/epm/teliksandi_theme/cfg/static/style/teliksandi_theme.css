@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Teliksandi Theme v2.0.2
+   Teliksandi Theme v2.0.4
    Frontend (ts-mode-public): Preserves UNSOED Deep Navy + Gold & Layout
    Backend (ts-mode-workspace): Hybrid Deep Navy App-Shell Dashboard + SVG Icons
    Typography: 100% Self-Hosted Plus Jakarta Sans WOFF2
@@ -49,6 +49,8 @@ html.ts-theme-active body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  width: 1em;
+  height: 1em;
   flex-shrink: 0;
 }
 
@@ -413,68 +415,97 @@ html.ts-theme-active.ts-mode-workspace.ts-shell-ready body {
   height: 16px;
 }
 
-/* Collapsed Icon-Rail State (Opsi C Hybrid -> HyperLab slim mode) */
-html.ts-sidebar-collapsed .ts-sidebar {
-  width: var(--ts-sidebar-collapsed-w);
-  flex-basis: var(--ts-sidebar-collapsed-w);
-}
-
-html.ts-sidebar-collapsed .ts-sb-brand-text,
-html.ts-sidebar-collapsed .ts-sb-search,
-html.ts-sidebar-collapsed .ts-sb-group-label,
-html.ts-sidebar-collapsed .ts-nav-label,
-html.ts-sidebar-collapsed .ts-user-info,
-html.ts-sidebar-collapsed .ts-logout-label {
-  display: none !important;
-}
-
-html.ts-sidebar-collapsed .ts-sb-head {
-  flex-direction: column;
-  padding: 0.75rem 0.5rem;
-  gap: 0.55rem;
-}
-
-html.ts-sidebar-collapsed .ts-sb-collapse-icon {
-  transform: rotate(180deg);
-}
-
-html.ts-sidebar-collapsed .ts-nav-item {
-  justify-content: center;
-  padding: 0.62rem 0.4rem;
-  border-left-width: 0;
-}
-
-html.ts-sidebar-collapsed .ts-nav-item.ts-nav-active {
-  box-shadow: inset 3px 0 0 var(--ts-accent);
-}
-
-html.ts-sidebar-collapsed .ts-user-card {
-  justify-content: center;
-}
-
-html.ts-sidebar-collapsed .ts-logout-btn {
-  padding: 0.52rem 0.4rem;
-}
-
-/* Hover Tooltip in Collapsed Icon-Rail Mode */
-html.ts-sidebar-collapsed .ts-nav-item[data-ts-tip]:hover::after,
-html.ts-sidebar-collapsed .ts-logout-btn[data-ts-tip]:hover::after {
-  content: attr(data-ts-tip);
-  position: absolute;
-  left: calc(100% + 10px);
-  top: 50%;
-  transform: translateY(-50%);
-  background: #071e3d;
-  color: #ffffff;
-  border: 1px solid rgba(245, 184, 0, 0.45);
+.ts-sb-close-btn {
+  display: none;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  overflow: hidden;
   border-radius: 8px;
-  padding: 0.34rem 0.68rem;
-  font-size: 0.78rem;
-  font-weight: 600;
-  white-space: nowrap;
-  z-index: 1060;
-  box-shadow: 0 8px 20px rgba(7, 30, 61, 0.22);
-  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.ts-sb-close-btn .ts-svg-wrap,
+.ts-sb-close-ico {
+  width: 16px;
+  height: 16px;
+}
+
+.ts-sb-close-btn:hover {
+  background: rgba(239, 68, 68, 0.3);
+  border-color: rgba(248, 113, 113, 0.6);
+}
+
+/* Collapsed Icon-Rail State (Desktop >= 992px ONLY — never leaks to mobile) */
+@media (min-width: 992px) {
+  html.ts-sidebar-collapsed .ts-sidebar {
+    width: var(--ts-sidebar-collapsed-w);
+    flex-basis: var(--ts-sidebar-collapsed-w);
+  }
+
+  html.ts-sidebar-collapsed .ts-sb-brand-text,
+  html.ts-sidebar-collapsed .ts-sb-search,
+  html.ts-sidebar-collapsed .ts-sb-group-label,
+  html.ts-sidebar-collapsed .ts-nav-label,
+  html.ts-sidebar-collapsed .ts-user-info,
+  html.ts-sidebar-collapsed .ts-logout-label {
+    display: none !important;
+  }
+
+  html.ts-sidebar-collapsed .ts-sb-head {
+    flex-direction: column;
+    padding: 0.75rem 0.5rem;
+    gap: 0.55rem;
+  }
+
+  html.ts-sidebar-collapsed .ts-sb-collapse-icon {
+    transform: rotate(180deg);
+  }
+
+  html.ts-sidebar-collapsed .ts-nav-item {
+    justify-content: center;
+    padding: 0.62rem 0.4rem;
+    border-left-width: 0;
+  }
+
+  html.ts-sidebar-collapsed .ts-nav-item.ts-nav-active {
+    box-shadow: inset 3px 0 0 var(--ts-accent);
+  }
+
+  html.ts-sidebar-collapsed .ts-user-card {
+    justify-content: center;
+  }
+
+  html.ts-sidebar-collapsed .ts-logout-btn {
+    padding: 0.52rem 0.4rem;
+  }
+
+  /* Hover Tooltip in Collapsed Icon-Rail Mode */
+  html.ts-sidebar-collapsed .ts-nav-item[data-ts-tip]:hover::after,
+  html.ts-sidebar-collapsed .ts-logout-btn[data-ts-tip]:hover::after {
+    content: attr(data-ts-tip);
+    position: absolute;
+    left: calc(100% + 10px);
+    top: 50%;
+    transform: translateY(-50%);
+    background: #071e3d;
+    color: #ffffff;
+    border: 1px solid rgba(245, 184, 0, 0.45);
+    border-radius: 8px;
+    padding: 0.34rem 0.68rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    z-index: 1060;
+    box-shadow: 0 8px 20px rgba(7, 30, 61, 0.22);
+    pointer-events: none;
+  }
 }
 
 /* Main Workspace Area & Top Breadcrumb Bar */
@@ -1008,14 +1039,42 @@ html.ts-theme-active .ep_sr_content {
 }
 
 @media (max-width: 991.98px) {
+  .ts-topbar {
+    height: auto;
+    min-height: 54px;
+    padding: 0.5rem 0.85rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
   .ts-mobile-menu-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    gap: 0.4rem;
+    width: auto;
+    height: auto;
+    padding: 0.38rem 0.78rem;
+    border-radius: 9px;
+    border: 1px solid var(--ts-primary-mid);
+    background: var(--ts-primary-mid);
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .ts-mobile-menu-btn .ts-svg-wrap {
+    width: 16px;
+    height: 16px;
   }
 
   .ts-sb-collapse-btn {
-    display: none;
+    display: none !important;
+  }
+
+  .ts-sb-close-btn {
+    display: inline-flex;
   }
 
   .ts-sidebar {
@@ -1023,22 +1082,37 @@ html.ts-theme-active .ep_sr_content {
     left: 0;
     top: 0;
     bottom: 0;
-    width: var(--ts-sidebar-w) !important;
-    transform: translateX(-105%);
-    transition: transform 0.24s var(--ts-ease);
+    height: 100vh;
+    height: 100dvh;
+    width: min(280px, 84vw) !important;
+    flex: none !important;
+    transform: translateX(-110%);
+    visibility: hidden;
+    pointer-events: none;
+    box-shadow: none;
+    transition: transform 0.24s var(--ts-ease), visibility 0.24s step-end;
+    z-index: 1050;
   }
 
   html.ts-sidebar-open .ts-sidebar {
     transform: translateX(0);
+    visibility: visible;
+    pointer-events: auto;
+    box-shadow: 10px 0 32px rgba(7, 30, 61, 0.3);
+    transition: transform 0.24s var(--ts-ease), visibility 0s;
+  }
+
+  html.ts-sidebar-open body {
+    overflow: hidden;
   }
 
   html.ts-sidebar-open .ts-sidebar-backdrop {
     display: block;
     position: fixed;
     inset: 0;
-    background: rgba(7, 30, 61, 0.45);
+    background: rgba(7, 30, 61, 0.5);
     backdrop-filter: blur(2px);
-    z-index: 1035;
+    z-index: 1045;
   }
 }
 
@@ -1047,6 +1121,16 @@ html.ts-theme-active .ep_sr_content {
   .ts-crumb-mid,
   .ts-crumb-sep {
     display: none;
+  }
+
+  .ts-topbar-right {
+    gap: 0.35rem;
+  }
+
+  .ts-top-btn,
+  .ts-top-btn:visited {
+    padding: 0.34rem 0.65rem;
+    font-size: 0.78rem;
   }
 
   .ts-admin-grid {

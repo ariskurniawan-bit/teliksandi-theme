@@ -1,4 +1,4 @@
-# Teliksandi Theme (`teliksandi_theme`) v2.0.2
+# Teliksandi Theme (`teliksandi_theme`) v2.0.4
 
 **[English](#english) | [Bahasa Indonesia](#bahasa-indonesia) | [Français](#français)**
 
@@ -15,7 +15,7 @@
   - Semantic status pills, semantic Approve/Return/Delete action buttons, and **bidirectional resizable textareas** (`resize: both`) for Abstract and longtext fields.
 
 ### Installation & Uninstall
-- **EPrints Bazaar UI:** Upload `dist/teliksandi_theme-2.0.1.epm` via **Admin → System Tools → EPrints Bazaar** (or install from Bazaar), click **Enable**, and regenerate static pages (`generate_static <archive_id>`).
+- **EPrints Bazaar UI:** Upload `dist/teliksandi_theme-2.0.4.epm` via **Admin → System Tools → EPrints Bazaar** (or install from Bazaar), click **Enable**, and regenerate static pages (`generate_static <archive_id>`).
 - **1-Click Revert:** Click **Disable** / **Uninstall** in **EPrints Bazaar** and run `generate_static <archive_id>`. Original `default.xml`, `homepage.xml`, and `custom.css` remain untouched.
 
 Developed by **Aris Kurniawan** — UPT Perpustakaan Universitas Jenderal Soedirman (UNSOED), Indonesia.
@@ -33,7 +33,7 @@ Developed by **Aris Kurniawan** — UPT Perpustakaan Universitas Jenderal Soedir
   - Lencana status *pill*, tombol aksi semantik, dan kolom **textarea Abstrak/isi panjang yang bisa ditarik lebar/tingginya secara dinamis** (`resize: both`) tanpa menimpa template inti (`default.xml`, `homepage.xml`, `custom.css`).
 
 ### Cara Pasang & Undo
-- **Pasang:** Unggah `dist/teliksandi_theme-2.0.1.epm` atau instal lewat **Admin → System Tools → EPrints Bazaar**, klik **Enable**, lalu jalankan `generate_static <archive_id>`.
+- **Pasang:** Unggah `dist/teliksandi_theme-2.0.4.epm` atau instal lewat **Admin → System Tools → EPrints Bazaar**, klik **Enable**, lalu jalankan `generate_static <archive_id>`.
 - **Undo / Batal:** Klik **Disable** atau **Uninstall** di **EPrints Bazaar**, lalu jalankan `generate_static <archive_id>`.
 
 Dikembangkan oleh **Aris Kurniawan** — UPT Perpustakaan Universitas Jenderal Soedirman (UNSOED), Indonesia.

@@ -20,7 +20,7 @@ SRC_DIR = os.path.join(ROOT_DIR, "src")
 DIST_DIR = os.path.join(ROOT_DIR, "dist")
 
 EPMID = "teliksandi_theme"
-VERSION = "2.0.2"
+VERSION = "2.0.4"
 TITLE = "Teliksandi Theme"
 CONTROLLER = "EPMC::TeliksandiTheme"
 HOME_PAGE = "https://github.com/ariskurniawan-bit/teliksandi-theme"

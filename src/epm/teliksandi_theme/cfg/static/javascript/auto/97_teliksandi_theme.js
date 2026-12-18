@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var THEME_VERSION = "2.0.2";
+  var THEME_VERSION = "2.0.4";
 
   function detectRelPath() {
     try {
