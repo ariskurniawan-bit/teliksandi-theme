@@ -1,4 +1,4 @@
-# Teliksandi Theme (`teliksandi_theme`) v2.0.1
+# Teliksandi Theme (`teliksandi_theme`) v2.0.2
 
 **[English](#english) | [Bahasa Indonesia](#bahasa-indonesia) | [Français](#français)**
 
@@ -12,7 +12,7 @@
   - Collapsible **Deep Navy Sidebar** (`258px` expanded ↔ `72px` slim icon-rail with persistent state & mobile drawer), consistent fixed-order workspace navigation across all screens, and server-synced user role metadata,
   - **100% bundled inline SVG vector icons** replacing legacy 2005 EPrints action PNGs non-destructively,
   - **Admin Tools Card Grid** (`dl.ep_action_list` turned into responsive cards with contextual icons),
-  - Semantic status pills and semantic Approve/Return/Delete action buttons.
+  - Semantic status pills, semantic Approve/Return/Delete action buttons, and **bidirectional resizable textareas** (`resize: both`) for Abstract and longtext fields.
 
 ### Installation & Uninstall
 - **EPrints Bazaar UI:** Upload `dist/teliksandi_theme-2.0.1.epm` via **Admin → System Tools → EPrints Bazaar** (or install from Bazaar), click **Enable**, and regenerate static pages (`generate_static <archive_id>`).
@@ -30,7 +30,7 @@ Developed by **Aris Kurniawan** — UPT Perpustakaan Universitas Jenderal Soedir
   - **Sidebar Hybrid Deep Navy UNSOED** yang konsisten di seluruh halaman workspace (termasuk saat membuka Statistik IRStats2 & Subject Map), bisa diciutkan (*collapse*) menjadi bilah ikon ramping `72px`, serta menampilkan peran user yang konsisten,
   - **Ikon SVG vektor modern 100% lokal** di dalam plugin untuk menggantikan ikon jadul EPrints 2005 pada tabel *Manage Deposits / Review Buffer*, sidebar, alert, dan kartu menu,
   - **Grid Kartu Admin Tools** (`Config Tools`, `System Tools`, `Bazaar`) yang rapi dan mudah dipindai,
-  - Lencana status *pill* & tombol aksi semantik tanpa menimpa template inti (`default.xml`, `homepage.xml`, `custom.css`).
+  - Lencana status *pill*, tombol aksi semantik, dan kolom **textarea Abstrak/isi panjang yang bisa ditarik lebar/tingginya secara dinamis** (`resize: both`) tanpa menimpa template inti (`default.xml`, `homepage.xml`, `custom.css`).
 
 ### Cara Pasang & Undo
 - **Pasang:** Unggah `dist/teliksandi_theme-2.0.1.epm` atau instal lewat **Admin → System Tools → EPrints Bazaar**, klik **Enable**, lalu jalankan `generate_static <archive_id>`.

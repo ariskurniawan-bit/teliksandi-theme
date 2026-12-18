@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Teliksandi Theme Bootstrap Variables v2.0.1 (Self-Hosted Plus Jakarta Sans)
+   Teliksandi Theme Bootstrap Variables v2.0.2 (Self-Hosted Plus Jakarta Sans)
    + Immediate Header Suppression on Workspace Pages (Zero Flicker)
    ========================================================================== */
 @font-face {
@@ -34,6 +34,10 @@ html.ts-theme-active body {
   font-family: var(--ts-font-sans) !important;
   background-color: var(--ts-bg) !important;
   color: var(--ts-ink) !important;
+}
+
+html.ts-theme-active textarea {
+  resize: both !important;
 }
 
 html.ts-theme-active.ts-mode-workspace:not(.ts-no-shell) .repo-topbar,

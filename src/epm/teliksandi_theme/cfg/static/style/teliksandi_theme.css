@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Teliksandi Theme v2.0.0
+   Teliksandi Theme v2.0.2
    Frontend (ts-mode-public): Preserves UNSOED Deep Navy + Gold & Layout
    Backend (ts-mode-workspace): Hybrid Deep Navy App-Shell Dashboard + SVG Icons
    Typography: 100% Self-Hosted Plus Jakarta Sans WOFF2
@@ -973,6 +973,31 @@ html.ts-theme-active.ts-mode-bazaar img[src*="images/epm/"] {
   border: 1px solid var(--ts-border);
   background: var(--ts-surface-muted);
   padding: 4px;
+}
+
+/* Dynamic Bidirectional Resize for Abstract & All Textarea Inputs
+   Overrides Bootstrap's resize:vertical and custom.css width:100% */
+html.ts-theme-active textarea,
+html.ts-theme-active .repo-content-card textarea,
+html.ts-theme-active .ep_form_input textarea,
+html.ts-theme-active .ep_sr_content textarea {
+  resize: both !important;
+  box-sizing: border-box;
+  width: auto;
+  min-width: 240px;
+  min-height: 90px;
+  max-width: 100%;
+  overflow: auto;
+}
+
+html.ts-theme-active .ep_sr_content,
+html.ts-theme-active .ep_sr_content table,
+html.ts-theme-active .ep_form_field_input {
+  max-width: 100%;
+}
+
+html.ts-theme-active .ep_sr_content {
+  overflow-x: auto;
 }
 
 /* ==========================================================================
