@@ -1,11 +1,11 @@
 /* ==========================================================================
-   Teliksandi Theme Bootstrap Loader (v2.0.1)
+   Teliksandi Theme Bootstrap Loader (v2.0.5)
    Sets synchronous workspace mode before paint to prevent header flicker
    ========================================================================== */
 (function () {
   "use strict";
 
-  var THEME_VERSION = "2.0.4";
+  var THEME_VERSION = "2.0.5";
 
   function detectRelPath() {
     try {

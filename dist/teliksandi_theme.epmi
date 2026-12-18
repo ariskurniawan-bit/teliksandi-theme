@@ -13,10 +13,10 @@
           <objectid>1</objectid>
           <filename>epm/teliksandi_theme/cfg/cfg.d/z_teliksandi_theme.pl</filename>
           <mime_type>text/x-perl</mime_type>
-          <hash>74c8b36c121694269cc206ea88a35d7c</hash>
+          <hash>f1248f5b78355e1ef2212f8a65646e50</hash>
           <hash_type>MD5</hash_type>
           <filesize>5159</filesize>
-          <mtime>2026-12-18 07:12:12</mtime>
+          <mtime>2026-12-18 08:05:36</mtime>
         </file>
         <file id='http://bazaar.eprints.org/id/file/2'>
           <fileid>2</fileid>
@@ -24,10 +24,10 @@
           <objectid>1</objectid>
           <filename>epm/teliksandi_theme/cfg/static/javascript/auto/97_teliksandi_theme.js</filename>
           <mime_type>application/javascript</mime_type>
-          <hash>5df63e7f1d6762948435c1335aac8ee0</hash>
+          <hash>3344930de04f9f3469564f08080b595a</hash>
           <hash_type>MD5</hash_type>
           <filesize>3508</filesize>
-          <mtime>2026-12-18 07:11:57</mtime>
+          <mtime>2026-12-18 08:05:31</mtime>
         </file>
         <file id='http://bazaar.eprints.org/id/file/3'>
           <fileid>3</fileid>
@@ -35,10 +35,10 @@
           <objectid>1</objectid>
           <filename>epm/teliksandi_theme/cfg/static/javascript/teliksandi_theme_app.js</filename>
           <mime_type>application/javascript</mime_type>
-          <hash>a150f88089fa6fb47f32ff4402232a79</hash>
+          <hash>451bfabc89123851469e306a4e03ab34</hash>
           <hash_type>MD5</hash_type>
-          <filesize>49321</filesize>
-          <mtime>2026-12-18 07:12:04</mtime>
+          <filesize>50011</filesize>
+          <mtime>2026-12-18 08:05:31</mtime>
         </file>
         <file id='http://bazaar.eprints.org/id/file/4'>
           <fileid>4</fileid>
@@ -46,10 +46,10 @@
           <objectid>1</objectid>
           <filename>epm/teliksandi_theme/cfg/static/style/auto/zzz_teliksandi_theme.css</filename>
           <mime_type>text/css</mime_type>
-          <hash>5d5864a85b47e80c2915bd8f728cf9e1</hash>
+          <hash>d0c4a326ae3cc6c02bf4fb0baae577fe</hash>
           <hash_type>MD5</hash_type>
           <filesize>1725</filesize>
-          <mtime>2026-12-18 07:11:57</mtime>
+          <mtime>2026-12-18 08:05:30</mtime>
         </file>
         <file id='http://bazaar.eprints.org/id/file/5'>
           <fileid>5</fileid>
@@ -68,10 +68,10 @@
           <objectid>1</objectid>
           <filename>epm/teliksandi_theme/cfg/static/style/teliksandi_theme.css</filename>
           <mime_type>text/css</mime_type>
-          <hash>a99a29f5e126d5e598b34623ee5f7a99</hash>
+          <hash>d214dfd092f4adf93dd464e634cf8220</hash>
           <hash_type>MD5</hash_type>
           <filesize>26719</filesize>
-          <mtime>2026-12-18 07:12:12</mtime>
+          <mtime>2026-12-18 08:05:30</mtime>
         </file>
         <file id='http://bazaar.eprints.org/id/file/7'>
           <fileid>7</fileid>
@@ -104,7 +104,7 @@
           <hash>3cb6367943f44875dfe69a18862870a1</hash>
           <hash_type>MD5</hash_type>
           <filesize>1253</filesize>
-          <mtime>2026-12-18 07:12:20</mtime>
+          <mtime>2026-12-18 08:06:00</mtime>
         </file>
       </files>
       <format>other</format>
@@ -125,7 +125,7 @@
           <hash>3cb6367943f44875dfe69a18862870a1</hash>
           <hash_type>MD5</hash_type>
           <filesize>1253</filesize>
-          <mtime>2026-12-18 07:12:20</mtime>
+          <mtime>2026-12-18 08:06:00</mtime>
         </file>
       </files>
       <mime_type>image/png</mime_type>
@@ -136,7 +136,7 @@
       <content>coverimage</content>
     </document>
   </documents>
-  <version>2.0.4</version>
+  <version>2.0.5</version>
   <controller>EPMC::TeliksandiTheme</controller>
   <creators>
     <item>
@@ -147,7 +147,7 @@
       <id>repository@unsoed.ac.id</id>
     </item>
   </creators>
-  <datestamp>2026-12-18 07:12:20</datestamp>
+  <datestamp>2026-12-18 08:06:00</datestamp>
   <title>Teliksandi Theme</title>
   <description>Dual-surface theme for EPrints 3.3.x: preserves UNSOED Deep Navy + Gold frontend with bundled self-hosted Plus Jakarta Sans WOFF2 font (zero external requests), and transforms the backend (/cgi/users/*) into a modern Hybrid App-Shell Dashboard featuring a collapsible Deep Navy sidebar, Admin Tools card grid, semantic status pills, and bundled inline vector SVG icons replacing legacy 2005 EPrints icons. 100% reversible.</description>
   <home_page>https://github.com/ariskurniawan-bit/teliksandi-theme</home_page>

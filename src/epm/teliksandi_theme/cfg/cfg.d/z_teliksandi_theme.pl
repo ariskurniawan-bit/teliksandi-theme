@@ -1,5 +1,5 @@
 # ==============================================================================
-# Teliksandi Theme (EPM: teliksandi_theme) Configuration - v2.0.4
+# Teliksandi Theme (EPM: teliksandi_theme) Configuration - v2.0.5
 # Dual-Surface Architecture:
 #   - Frontend (Public): Preserves UNSOED Deep Navy + Gold + Self-Hosted Font
 #   - Backend (/cgi/users/* & ?ts_ws=1): Consistent Hybrid Deep Navy Sidebar
@@ -9,7 +9,7 @@
 $c->{teliksandi_theme} = {
 	# Master toggle (set to 0 to pause theme injection without uninstalling)
 	enabled                => 1,
-	version                => "2.0.4",
+	version                => "2.0.5",
 
 	# UNSOED Deep Navy + Gold Palette
 	primary                => "#071e3d",
@@ -54,7 +54,7 @@ $c->add_trigger( EPrints::Const::EP_TRIGGER_DYNAMIC_TEMPLATE, sub {
 			return $val;
 		};
 
-		my $ver = $cfg->{version} || "2.0.4";
+		my $ver = $cfg->{version} || "2.0.5";
 		$ver =~ s/[^0-9A-Za-z._-]//g;
 		my $rel_path = $repo->config( "rel_path" ) || "";
 		$rel_path =~ s{/*$}{};

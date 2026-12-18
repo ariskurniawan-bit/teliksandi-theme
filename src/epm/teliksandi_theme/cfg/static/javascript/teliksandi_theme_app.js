@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Teliksandi Theme App-Shell & Icon Engine (v2.0.1)
+   Teliksandi Theme App-Shell & Icon Engine (v2.0.5)
    100% Consistent Hybrid Sidebar + Self-Hosted Fonts + Bundled SVG Icons
    ========================================================================== */
 (function () {
@@ -8,7 +8,7 @@
   if (window.__TeliksandiThemeAppV2) return;
   window.__TeliksandiThemeAppV2 = true;
 
-  var SESSION_STORAGE_KEY = "ts_ws_session_v2_1";
+  var SESSION_STORAGE_KEY = "ts_ws_session_v2_2";
 
   var ICONS = {
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
@@ -534,6 +534,18 @@
     } catch (e) {}
   }
 
+  function isTransientTool(href, screen, label) {
+    var h = String(href || "");
+    var s = String(screen || "");
+    var l = String(label || "").replace(/\s+/g, " ").trim();
+    if (/(?:[?&])edit_phrases=yes(?:&|$)/i.test(h)) return true;
+    if (s.indexOf("Admin::Phrases") !== -1) return true;
+    if (s.indexOf("Admin::Config::Edit::XPage") !== -1) return true;
+    if (/(?:[?&])configfile=/i.test(h) && /edit/i.test(l)) return true;
+    if (/^edit page( phrases)?$/i.test(l)) return true;
+    return false;
+  }
+
   function extractDomWorkspaceSession() {
     var toolsList = document.querySelector("ul.ep_tm_key_tools");
     var userSpan = document.querySelector("ul.ep_tm_key_tools .logged_in_as");
@@ -574,11 +586,10 @@
       var screen = getScreenParam(href);
 
       // Move transient screen-only editors (Phrases / XPage) out of sidebar into topbar utility
-      if (
-        screen.indexOf("Admin::Phrases") !== -1 ||
-        screen.indexOf("Admin::Config::Edit::XPage") !== -1
-      ) {
-        phraseTool = { href: href, label: label };
+      if (isTransientTool(href, screen, label)) {
+        if (!phraseTool && !/(?:[?&])edit_phrases=yes(?:&|$)/i.test(window.location.search || "")) {
+          phraseTool = { href: href, label: label };
+        }
         continue;
       }
 
@@ -590,7 +601,7 @@
       if (screen === "Admin" || screen.indexOf("Admin::") === 0) hasAdminLink = true;
       if (screen === "Review" || screen.indexOf("Review::") === 0) hasReviewLink = true;
 
-      var key = screen || href;
+      var key = screen || ("lbl:" + label.toLowerCase()) || href;
       if (seenKeys[key]) continue;
       seenKeys[key] = true;
 
@@ -625,8 +636,9 @@
       var list = orderList[g];
       for (var i = 0; i < list.length; i++) {
         var it = list[i];
-        var key = it.screen || it.href;
-        if (key === "Admin::Phrases" || key === "Admin::Config::Edit::XPage") continue;
+        if (isTransientTool(it.href, it.screen, it.label)) continue;
+        var normLbl = String(it.label || "").replace(/\s+/g, " ").trim().toLowerCase();
+        var key = it.screen || (normLbl ? "lbl:" + normLbl : "") || it.href;
         byKey[key] = {
           href: it.href,
           label: it.label,
